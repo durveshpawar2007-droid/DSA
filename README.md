@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0986-interval-list-intersections](https://github.com/durveshpawar2007-droid/DSA/tree/master/0986-interval-list-intersections) |
 | [0992-subarrays-with-k-different-integers](https://github.com/durveshpawar2007-droid/DSA/tree/master/0992-subarrays-with-k-different-integers) |
 | [1004-max-consecutive-ones-iii](https://github.com/durveshpawar2007-droid/DSA/tree/master/1004-max-consecutive-ones-iii) |
+| [1094-car-pooling](https://github.com/durveshpawar2007-droid/DSA/tree/master/1094-car-pooling) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/durveshpawar2007-droid/DSA/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 ## Two Pointers
 |  |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/durveshpawar2007-droid/DSA/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/durveshpawar2007-droid/DSA/tree/master/0075-sort-colors) |
 | [0435-non-overlapping-intervals](https://github.com/durveshpawar2007-droid/DSA/tree/master/0435-non-overlapping-intervals) |
+| [1094-car-pooling](https://github.com/durveshpawar2007-droid/DSA/tree/master/1094-car-pooling) |
 ## Quicksort
 |  |
 | ------- |
@@ -85,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/durveshpawar2007-droid/DSA/tree/master/0724-find-pivot-index) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/durveshpawar2007-droid/DSA/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/durveshpawar2007-droid/DSA/tree/master/1004-max-consecutive-ones-iii) |
+| [1094-car-pooling](https://github.com/durveshpawar2007-droid/DSA/tree/master/1094-car-pooling) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -140,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/durveshpawar2007-droid/DSA/tree/master/0239-sliding-window-maximum) |
+| [1094-car-pooling](https://github.com/durveshpawar2007-droid/DSA/tree/master/1094-car-pooling) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -196,4 +200,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0435-non-overlapping-intervals](https://github.com/durveshpawar2007-droid/DSA/tree/master/0435-non-overlapping-intervals) |
+## Simulation
+|  |
+| ------- |
+| [1094-car-pooling](https://github.com/durveshpawar2007-droid/DSA/tree/master/1094-car-pooling) |
 <!---LeetCode Topics End-->
