@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/durveshpawar2007-droid/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/durveshpawar2007-droid/DSA/tree/master/0344-reverse-string) |
 | [0567-permutation-in-string](https://github.com/durveshpawar2007-droid/DSA/tree/master/0567-permutation-in-string) |
+| [0844-backspace-string-compare](https://github.com/durveshpawar2007-droid/DSA/tree/master/0844-backspace-string-compare) |
 | [0986-interval-list-intersections](https://github.com/durveshpawar2007-droid/DSA/tree/master/0986-interval-list-intersections) |
 ## Sorting
 |  |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/durveshpawar2007-droid/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/durveshpawar2007-droid/DSA/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/durveshpawar2007-droid/DSA/tree/master/0567-permutation-in-string) |
+| [0844-backspace-string-compare](https://github.com/durveshpawar2007-droid/DSA/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/durveshpawar2007-droid/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1544-make-the-string-great](https://github.com/durveshpawar2007-droid/DSA/tree/master/1544-make-the-string-great) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/durveshpawar2007-droid/DSA/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
@@ -205,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/durveshpawar2007-droid/DSA/tree/master/0085-maximal-rectangle) |
 | [0234-palindrome-linked-list](https://github.com/durveshpawar2007-droid/DSA/tree/master/0234-palindrome-linked-list) |
 | [0503-next-greater-element-ii](https://github.com/durveshpawar2007-droid/DSA/tree/master/0503-next-greater-element-ii) |
+| [0844-backspace-string-compare](https://github.com/durveshpawar2007-droid/DSA/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/durveshpawar2007-droid/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/durveshpawar2007-droid/DSA/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1544-make-the-string-great](https://github.com/durveshpawar2007-droid/DSA/tree/master/1544-make-the-string-great) |
@@ -225,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0844-backspace-string-compare](https://github.com/durveshpawar2007-droid/DSA/tree/master/0844-backspace-string-compare) |
 | [1094-car-pooling](https://github.com/durveshpawar2007-droid/DSA/tree/master/1094-car-pooling) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/durveshpawar2007-droid/DSA/tree/master/2696-minimum-string-length-after-removing-substrings) |
 ## Bracket Sequences
