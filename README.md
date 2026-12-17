@@ -143,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2269-find-the-k-beauty-of-a-number](https://github.com/durveshpawar2007-droid/DSA/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/durveshpawar2007-droid/DSA/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/durveshpawar2007-droid/DSA/tree/master/2696-minimum-string-length-after-removing-substrings) |
+| [3174-clear-digits](https://github.com/durveshpawar2007-droid/DSA/tree/master/3174-clear-digits) |
 ## Counting
 |  |
 | ------- |
@@ -213,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1544-make-the-string-great](https://github.com/durveshpawar2007-droid/DSA/tree/master/1544-make-the-string-great) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/durveshpawar2007-droid/DSA/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/durveshpawar2007-droid/DSA/tree/master/2696-minimum-string-length-after-removing-substrings) |
+| [3174-clear-digits](https://github.com/durveshpawar2007-droid/DSA/tree/master/3174-clear-digits) |
 ## Recursion
 |  |
 | ------- |
@@ -231,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0844-backspace-string-compare](https://github.com/durveshpawar2007-droid/DSA/tree/master/0844-backspace-string-compare) |
 | [1094-car-pooling](https://github.com/durveshpawar2007-droid/DSA/tree/master/1094-car-pooling) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/durveshpawar2007-droid/DSA/tree/master/2696-minimum-string-length-after-removing-substrings) |
+| [3174-clear-digits](https://github.com/durveshpawar2007-droid/DSA/tree/master/3174-clear-digits) |
 ## Bracket Sequences
 |  |
 | ------- |
