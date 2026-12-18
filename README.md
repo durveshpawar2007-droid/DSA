@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0525-contiguous-array](https://github.com/durveshpawar2007-droid/DSA/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/durveshpawar2007-droid/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/durveshpawar2007-droid/DSA/tree/master/0643-maximum-average-subarray-i) |
+| [0682-baseball-game](https://github.com/durveshpawar2007-droid/DSA/tree/master/0682-baseball-game) |
 | [0724-find-pivot-index](https://github.com/durveshpawar2007-droid/DSA/tree/master/0724-find-pivot-index) |
 | [0904-fruit-into-baskets](https://github.com/durveshpawar2007-droid/DSA/tree/master/0904-fruit-into-baskets) |
 | [0918-maximum-sum-circular-subarray](https://github.com/durveshpawar2007-droid/DSA/tree/master/0918-maximum-sum-circular-subarray) |
@@ -208,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/durveshpawar2007-droid/DSA/tree/master/0085-maximal-rectangle) |
 | [0234-palindrome-linked-list](https://github.com/durveshpawar2007-droid/DSA/tree/master/0234-palindrome-linked-list) |
 | [0503-next-greater-element-ii](https://github.com/durveshpawar2007-droid/DSA/tree/master/0503-next-greater-element-ii) |
+| [0682-baseball-game](https://github.com/durveshpawar2007-droid/DSA/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/durveshpawar2007-droid/DSA/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/durveshpawar2007-droid/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/durveshpawar2007-droid/DSA/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
@@ -230,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0682-baseball-game](https://github.com/durveshpawar2007-droid/DSA/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/durveshpawar2007-droid/DSA/tree/master/0844-backspace-string-compare) |
 | [1094-car-pooling](https://github.com/durveshpawar2007-droid/DSA/tree/master/1094-car-pooling) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/durveshpawar2007-droid/DSA/tree/master/2696-minimum-string-length-after-removing-substrings) |
