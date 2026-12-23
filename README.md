@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/durveshpawar2007-droid/DSA/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/durveshpawar2007-droid/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/durveshpawar2007-droid/DSA/tree/master/0085-maximal-rectangle) |
+| [0128-longest-consecutive-sequence](https://github.com/durveshpawar2007-droid/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0152-maximum-product-subarray](https://github.com/durveshpawar2007-droid/DSA/tree/master/0152-maximum-product-subarray) |
 | [0209-minimum-size-subarray-sum](https://github.com/durveshpawar2007-droid/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0229-majority-element-ii](https://github.com/durveshpawar2007-droid/DSA/tree/master/0229-majority-element-ii) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/durveshpawar2007-droid/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/durveshpawar2007-droid/DSA/tree/master/0076-minimum-window-substring) |
+| [0128-longest-consecutive-sequence](https://github.com/durveshpawar2007-droid/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/durveshpawar2007-droid/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/durveshpawar2007-droid/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/durveshpawar2007-droid/DSA/tree/master/0202-happy-number) |
@@ -275,4 +277,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/durveshpawar2007-droid/DSA/tree/master/0229-majority-element-ii) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/durveshpawar2007-droid/DSA/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
