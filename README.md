@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/durveshpawar2007-droid/DSA/tree/master/0435-non-overlapping-intervals) |
 | [0503-next-greater-element-ii](https://github.com/durveshpawar2007-droid/DSA/tree/master/0503-next-greater-element-ii) |
 | [0525-contiguous-array](https://github.com/durveshpawar2007-droid/DSA/tree/master/0525-contiguous-array) |
+| [0554-brick-wall](https://github.com/durveshpawar2007-droid/DSA/tree/master/0554-brick-wall) |
 | [0560-subarray-sum-equals-k](https://github.com/durveshpawar2007-droid/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/durveshpawar2007-droid/DSA/tree/master/0643-maximum-average-subarray-i) |
 | [0682-baseball-game](https://github.com/durveshpawar2007-droid/DSA/tree/master/0682-baseball-game) |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0438-find-all-anagrams-in-a-string](https://github.com/durveshpawar2007-droid/DSA/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/durveshpawar2007-droid/DSA/tree/master/0451-sort-characters-by-frequency) |
 | [0525-contiguous-array](https://github.com/durveshpawar2007-droid/DSA/tree/master/0525-contiguous-array) |
+| [0554-brick-wall](https://github.com/durveshpawar2007-droid/DSA/tree/master/0554-brick-wall) |
 | [0560-subarray-sum-equals-k](https://github.com/durveshpawar2007-droid/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/durveshpawar2007-droid/DSA/tree/master/0567-permutation-in-string) |
 | [0904-fruit-into-baskets](https://github.com/durveshpawar2007-droid/DSA/tree/master/0904-fruit-into-baskets) |
