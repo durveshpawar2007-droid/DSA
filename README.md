@@ -115,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/durveshpawar2007-droid/DSA/tree/master/0085-maximal-rectangle) |
 | [0152-maximum-product-subarray](https://github.com/durveshpawar2007-droid/DSA/tree/master/0152-maximum-product-subarray) |
 | [0435-non-overlapping-intervals](https://github.com/durveshpawar2007-droid/DSA/tree/master/0435-non-overlapping-intervals) |
+| [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/durveshpawar2007-droid/DSA/tree/master/0828-count-unique-characters-of-all-substrings-of-a-given-string) |
 | [0918-maximum-sum-circular-subarray](https://github.com/durveshpawar2007-droid/DSA/tree/master/0918-maximum-sum-circular-subarray) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/durveshpawar2007-droid/DSA/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 ## Hash Table
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0554-brick-wall](https://github.com/durveshpawar2007-droid/DSA/tree/master/0554-brick-wall) |
 | [0560-subarray-sum-equals-k](https://github.com/durveshpawar2007-droid/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/durveshpawar2007-droid/DSA/tree/master/0567-permutation-in-string) |
+| [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/durveshpawar2007-droid/DSA/tree/master/0828-count-unique-characters-of-all-substrings-of-a-given-string) |
 | [0904-fruit-into-baskets](https://github.com/durveshpawar2007-droid/DSA/tree/master/0904-fruit-into-baskets) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/durveshpawar2007-droid/DSA/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0992-subarrays-with-k-different-integers](https://github.com/durveshpawar2007-droid/DSA/tree/master/0992-subarrays-with-k-different-integers) |
@@ -150,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0438-find-all-anagrams-in-a-string](https://github.com/durveshpawar2007-droid/DSA/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/durveshpawar2007-droid/DSA/tree/master/0451-sort-characters-by-frequency) |
 | [0567-permutation-in-string](https://github.com/durveshpawar2007-droid/DSA/tree/master/0567-permutation-in-string) |
+| [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/durveshpawar2007-droid/DSA/tree/master/0828-count-unique-characters-of-all-substrings-of-a-given-string) |
 | [0844-backspace-string-compare](https://github.com/durveshpawar2007-droid/DSA/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/durveshpawar2007-droid/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1544-make-the-string-great](https://github.com/durveshpawar2007-droid/DSA/tree/master/1544-make-the-string-great) |
